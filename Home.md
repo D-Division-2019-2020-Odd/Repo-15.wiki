@@ -3,9 +3,11 @@ Welcome to the Repo-15 wiki!
 
 D DIVISION
 
-Designers- Prajwal,visal,kedar,prithviraj
+Designers: Prajwal, vishal, kedar, Prithviraj
 
-clients-Raghu sir
+clients: Raghu sir
+
+users: Raghu sir
 
 
 
