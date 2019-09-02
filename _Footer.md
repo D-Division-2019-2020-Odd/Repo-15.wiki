@@ -1,2 +1,1 @@
-# electrical components                                                                                                                                                          ##  arduino board                                  
-arduino board an open-source platform used for building electronics project arduino consist of both a physical programmable circute board (aften referred to as a microcontrller) and a piece of softwear, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.
+welcome to the Repo-15 Wiki 
