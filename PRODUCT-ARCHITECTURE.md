@@ -1,7 +1,15 @@
  # SUB SYSTEMS LIST
 
-1) # Input of unmixed snacks
-2) # Mixing of snacks
-3) # Output of mixed snacks
+1) ## Input of unmixed snacks
+2) ## Mixing of snacks
+3) ## Output of mixed snacks
 
-### Interaction between the subsystems
+# Interaction between the subsystems
+
+1) ## Input of unmixed snacks
+
+Input of unmixed           mixing of 
+    snacks                  snacks     
+  |--|---|--|
+
+
