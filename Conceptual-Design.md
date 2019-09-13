@@ -1,4 +1,2 @@
 # OJECTIVES
-Hygen
-Safety
-Automatic 
+
