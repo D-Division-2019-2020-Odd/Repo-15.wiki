@@ -1,0 +1,5 @@
+ # SUB SYSTEMS LIST
+
+1) # Input of unmixed snacks
+2) # Mixing of snacks
+3)# Output of mixed snacks
