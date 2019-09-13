@@ -8,8 +8,7 @@
 
 1) ## Input of unmixed snacks
 
-Input of unmixed           mixing of 
-    snacks                  snacks     
-  |--|---|--|
+Input of unmixed snacks         mixing of snacks    output of mixed snacks     
+  |--|---|--|---|  
 
 
